@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+body{
+    font-family: "JetBrains Mono", serif;
+    font-optical-sizing: auto;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    background-color: #1E1C25;
+}
+
+h2{
+    text-align: center;
+}

@@ -1,0 +1,50 @@
+.card{
+    position: relative;
+    overflow: hidden;
+    width: 375px;
+    height: 145px;
+    display: flex;
+}
+.card img{
+    width: 115px;
+    height: 115px;
+    margin: 15px;
+    align-self: center;
+    border-radius: 20px;
+}
+
+.card-text{
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text .card-title{
+    margin: 25px 0 0;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.card-text .card-subtitle{
+    margin: 0 0 0 2px;
+    font-size: 14px;   
+}
+
+.card-text .card-description{
+    font-size: 12px;
+    font-weight: 300;
+    margin: 8px 25px 0 2px;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 5px; 
+    background: linear-gradient(to right, 
+        #402c72 0%, #402c72 25%, 
+        #c42f6e 25%, #c42f6e 50%, 
+        #e52d3d 50%, #e52d3d 75%, 
+        #f28726 75%, #f28726 100%
+    );
+}

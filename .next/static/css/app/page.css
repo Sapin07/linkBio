@@ -1,0 +1,97 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/page.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************/
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+body{
+    font-family: "JetBrains Mono", serif;
+    font-optical-sizing: auto;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    background-color: #1E1C25;
+}
+
+h2{
+    text-align: center;
+}
+
+/*!***************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/buttonList/ButtonList.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************/
+ul{
+    list-style: none;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    width: 300px;
+    margin-top: 15px;
+    border: solid #fff 1px;
+}
+
+a .FontAwesomeIcon{
+    width: 30px;
+    height: 30px;
+    margin: 3px 3px 3px 30px;
+}
+ 
+a p{
+    width: 100%;
+    text-align: center;
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/card/Cards.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************/
+.card{
+    position: relative;
+    overflow: hidden;
+    width: 375px;
+    height: 145px;
+    display: flex;
+}
+.card img{
+    width: 115px;
+    height: 115px;
+    margin: 15px;
+    align-self: center;
+    border-radius: 20px;
+}
+
+.card-text{
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text .card-title{
+    margin: 25px 0 0;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.card-text .card-subtitle{
+    margin: 0 0 0 2px;
+    font-size: 14px;   
+}
+
+.card-text .card-description{
+    font-size: 12px;
+    font-weight: 300;
+    margin: 8px 25px 0 2px;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 5px; 
+    background: linear-gradient(to right, 
+        #402c72 0%, #402c72 25%, 
+        #c42f6e 25%, #c42f6e 50%, 
+        #e52d3d 50%, #e52d3d 75%, 
+        #f28726 75%, #f28726 100%
+    );
+}

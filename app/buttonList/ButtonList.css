@@ -1,0 +1,23 @@
+ul{
+    list-style: none;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    width: 300px;
+    margin-top: 15px;
+    border: solid #fff 1px;
+}
+
+a .FontAwesomeIcon{
+    width: 30px;
+    height: 30px;
+    margin: 3px 3px 3px 30px;
+}
+ 
+a p{
+    width: 100%;
+    text-align: center;
+}
